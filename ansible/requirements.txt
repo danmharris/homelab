@@ -1,5 +1,5 @@
 ansible==12.3.0
-ansible-core==2.22.0
+ansible-core==2.22.1
 cffi==2.1.1
 cryptography==46.0.7
 Jinja2==3.1.6
